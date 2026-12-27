@@ -1,3 +1,6 @@
 langchain
 langchain_community
-langchain
+langchain-openai
+langchain-groq
+python-dotenv
+langchain-google-genai
